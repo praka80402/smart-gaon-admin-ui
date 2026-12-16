@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
+const API_BASE = "https://smartgaonadmin.duckdns.org";
 
 export default function VeterinaryDoctorsAdmin() {
   const [items, setItems] = useState([]);
