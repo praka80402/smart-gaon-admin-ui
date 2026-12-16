@@ -16,6 +16,7 @@ import UserManagement from "./pages/UserManagement";
 import DonationAdmin from "./pages/donation/DonationAdmin";
 import NcertMain from "./pages/shikshasahayak/Shikshsahayak";
 import SevaBazarAdmin from "./pages/sevabazar/SevaBazarAdmin";
+import VeterinaryDoctorsAdmin from "./pages/VeterinaryDoctorsAdmin";
 import GaonSathiManager from "./pages/gaon-sathi/GaonSathiManager";
 import MediaPressAdminPage from "./pages/media_press/media_press";
 import AdminQuickServices from "./pages/quick/AdminQuickServices";
@@ -150,6 +151,14 @@ function App() {
             path="/shiksha"
             element={
               isLoggedIn ? <NcertMain /> : <Navigate to="/login" />
+            }
+          />
+
+          {/* KISAN MITRA - VETERINARY DOCTORS */}
+          <Route
+            path="/kisan-mitra"
+            element={
+              isLoggedIn ? <VeterinaryDoctorsAdmin /> : <Navigate to="/login" />
             }
           />
 

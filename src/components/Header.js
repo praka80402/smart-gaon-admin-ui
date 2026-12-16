@@ -70,6 +70,7 @@ const getInitial = () => {
   { name: "Shiksha Sahayak", path: "/shiksha" },
   { name: "Gaon Connect", path: "/gaon-connect" },
   { name: "Donation", path: "/donation" },
+  { name: "Kisan Mitra", path: "/kisan-mitra" },
   { name: "Seva Bazar", path: "/seva-bazar" },
   { name: "Gaon Saathi", path: "/gaon-saathi" },
   { name: "Media & Press", path: "/media_press" },
